@@ -59,6 +59,7 @@ apn123456 mobile
 - [IoT SIM for GPS trackers: 30 MB plans, pooled data and APN setup](https://www.globallotsim.com/gps-tracker-sim/)
 - [GPS tracker reporting intervals and keep-alive timers](https://www.globallotsim.com/iot-sim-for-gps-tracker-reporting-intervals-and-keep-alive-timers/) — firmware settings that drive monthly data
 - [2G and 3G shutdowns for GPS trackers](https://www.globallotsim.com/iot-sim-for-gps-trackers-after-2g-3g-shutdown-migration-and-sms-continuity/) — finding 2G-only units, LTE Cat-1/LTE-M replacements, SMS on LTE
+- [Cold-chain truck monitoring across countries](https://www.globallotsim.com/iot-sim-for-logistics-cold-chain-truck-multi-country-roaming-and-profiles/) — roaming limits, local profiles and data for reefer telematics units
 
 ## License
 
