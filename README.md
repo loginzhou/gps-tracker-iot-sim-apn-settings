@@ -57,6 +57,7 @@ apn123456 mobile
 
 - [IoT data usage calculator](https://www.globallotsim.com/iot-data-usage-calculator/) — estimate monthly data per device and per fleet ([source](https://github.com/loginzhou/iot-data-usage-calculator))
 - [IoT SIM for GPS trackers: 30 MB plans, pooled data and APN setup](https://www.globallotsim.com/gps-tracker-sim/)
+- [Do GPS trackers need a SIM card?](https://www.globallotsim.com/what-sim-card-does-a-gps-tracker-need-network-size-and-plan-checks/) — which trackers need one, matching the module's network and slot size, and preparing the SIM (PIN, APN, ICCID record)
 - [GPS tracker reporting intervals and keep-alive timers](https://www.globallotsim.com/iot-sim-for-gps-tracker-reporting-intervals-and-keep-alive-timers/) — firmware settings that drive monthly data
 - [GPS tracker not connecting to the network](https://www.globallotsim.com/iot-sim-for-gps-trackers-not-connecting-to-network-sim-and-apn-causes/) — SIM activation, APN, 2G/3G support, roaming permission and used-up data, with AT command checks and two swap tests
 - [LTE-M GPS trackers: battery life, PSM and eDRX](https://www.globallotsim.com/iot-sim-for-lte-m-gps-trackers-battery-life-and-network-settings/) — why reporting less often barely helps, and which network timers to check per country
