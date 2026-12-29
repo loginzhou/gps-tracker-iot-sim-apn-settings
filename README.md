@@ -62,7 +62,7 @@ apn123456 mobile
 - [GPS tracker not connecting to the network](https://www.globallotsim.com/iot-sim-for-gps-trackers-not-connecting-to-network-sim-and-apn-causes/) — SIM activation, APN, 2G/3G support, roaming permission and used-up data, with AT command checks and two swap tests
 - [LTE-M GPS trackers: battery life, PSM and eDRX](https://www.globallotsim.com/iot-sim-for-lte-m-gps-trackers-battery-life-and-network-settings/) — why reporting less often barely helps, and which network timers to check per country
 - [2G and 3G shutdowns for GPS trackers](https://www.globallotsim.com/iot-sim-for-gps-trackers-after-2g-3g-shutdown-migration-and-sms-continuity/) — finding 2G-only units, LTE Cat-1/LTE-M replacements, SMS on LTE
-- [Cold-chain truck monitoring across countries](https://www.globallotsim.com/iot-sim-for-logistics-cold-chain-truck-multi-country-roaming-and-profiles/) — roaming limits, local profiles and data for reefer telematics units
+- [4G GPS trackers for seniors and personal safety](https://www.globallotsim.com/iot-sim-for-4g-gps-trackers-for-elderly-and-personal-safety/) — what an SOS button needs from the SIM (data, VoLTE voice, SMS), fallback tests with 2G/3G disabled and monthly data
 - [OBD GPS trackers for vehicles](https://www.globallotsim.com/iot-sim-for-obd-gps-trackers-plug-in-vehicle-tracking-and-data-use/) — ignition detection, parked battery drain and a monthly data budget for plug-in trackers
 - [4G GPS trackers for motorcycles and e-bikes](https://www.globallotsim.com/iot-sim-for-motorcycle-and-bike-gps-trackers-theft-alerts-and-wired-power/) — theft alert timing, wired power with a backup cell, SMS on LTE and data for alarm bursts
 
